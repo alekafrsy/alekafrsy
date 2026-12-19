@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Alekafrsy! 👋
 
-<!--
-**alekafrsy/alekafrsy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student and self-taught web builder from Indonesia, currently preparing for **UTBK SNBT** while building interactive web tools to make studying more effective and enjoyable.
 
-Here are some ideas to get you started:
+#### 🚀 What I'm Building
+* **[MaxiRecall — UTBK SNBT](https://github.io)**: An interactive English vocabulary web app (**6,200+ words** from American Oxford 3000, Oxford 5000, and the Academic Word List) powered by *Active Recall*, an auto-dictionary, and 5,000+ credible Soshum & Saintek reading passages.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🎯 Current Focus
+* 📚 Intensive preparation for UTBK SNBT
+* 💻 Building clean, interactive web applications (HTML, CSS, JavaScript)
+* 🧠 Exploring *Active Recall* and *Spaced Repetition* learning methods
+
+#### 🌐 Try My Project
+* Check out the live web app here: [MaxiRecall — UTBK SNBT](https://github.io)
